@@ -1,0 +1,253 @@
+{
+  "run_time": "2026-04-24 03:58:05",
+  "case_summary": {
+    "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\Instance-and-case-master\\case\\case.csv",
+    "encoding": "gb18030",
+    "rows_total": 227,
+    "cols": 11,
+    "header": [
+      "No.",
+      "Longtitude",
+      "Latitude",
+      "Delivery demand",
+      "Pickup demand",
+      "Left time for delivering",
+      "Right time for delivering",
+      "Left time for pickup",
+      "Right time for pickup",
+      "Responsible DD",
+      "Responsible PD"
+    ],
+    "dd_count": 3,
+    "pd_count": 3,
+    "customer_count": 220,
+    "sample_lon_decimal": [
+      106.44290852777779,
+      106.46806363888889,
+      106.39342358333334,
+      106.40239580555556,
+      106.42055
+    ],
+    "sample_lat_decimal": [
+      29.50290213888889,
+      29.53545227777778,
+      29.532570333333332,
+      29.501213805555555,
+      29.539887222222223
+    ]
+  },
+  "benchmark_summary": {
+    "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\Instance-and-case-master\\Bench mark instances",
+    "file_count": 30,
+    "rows_min": 51,
+    "rows_max": 157,
+    "rows_avg": 103.53333333333333,
+    "schema_variant_count": 2,
+    "schema_variants": [
+      {
+        "schema": "cols=15|header=('Nodes', 'X', 'Y', 'Delivery demands', 'Picku up demands', 'Time windows left D', 'Time windows right D', 'Time windows left P', 'Time windows right P', 'Known time', 'DCs', 'PCs', None, None, None)",
+        "files": [
+          "1 Instance.xlsx",
+          "4 Instance4.xlsx"
+        ],
+        "file_count": 2
+      },
+      {
+        "schema": "cols=12|header=('Nodes', 'X', 'Y', 'Delivery demands', 'Picku up demands', 'Time windows left D', 'Time windows right D', 'Time windows left P', 'Time windows right P', 'Known time', 'DCs', 'PCs')",
+        "files": [
+          "10 Instance10.xlsx",
+          "11 Instance11.xlsx",
+          "12 Instance12.xlsx",
+          "13 Instance13.xlsx",
+          "14 Instance14.xlsx",
+          "15 Instance15 .xlsx",
+          "16 Instance16.xlsx",
+          "17 Instance17.xlsx",
+          "18 Instance18.xlsx",
+          "19 Instance19.xlsx",
+          "2 Instance.xlsx",
+          "20 Instance20.xlsx",
+          "21 Instance21.xlsx",
+          "22 Instance22.xlsx",
+          "23 Instance23.xlsx",
+          "24 Instance24.xlsx",
+          "25 Instance25 .xlsx",
+          "26 Instance26.xlsx",
+          "27 Instance27.xlsx",
+          "28 Instance28.xlsx",
+          "29 Instance29.xlsx",
+          "3 Instance3.xlsx",
+          "30 Instance30.xlsx",
+          "5 Instance5.xlsx",
+          "6 Instance6.xlsx",
+          "7 Instance7.xlsx",
+          "8 Instance8.xlsx",
+          "9 Instance9.xlsx"
+        ],
+        "file_count": 28
+      }
+    ],
+    "sample_files": [
+      {
+        "file": "1 Instance.xlsx",
+        "sheet": "Sheet1",
+        "rows": 51,
+        "cols": 15,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "10 Instance10.xlsx",
+        "sheet": "Sheet1",
+        "rows": 154,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "11 Instance11.xlsx",
+        "sheet": "Sheet1",
+        "rows": 52,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "12 Instance12.xlsx",
+        "sheet": "Sheet1",
+        "rows": 76,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "13 Instance13.xlsx",
+        "sheet": "Sheet1",
+        "rows": 100,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "14 Instance14.xlsx",
+        "sheet": "Sheet1",
+        "rows": 124,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "15 Instance15 .xlsx",
+        "sheet": "Sheet1",
+        "rows": 154,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      },
+      {
+        "file": "16 Instance16.xlsx",
+        "sheet": "Sheet1",
+        "rows": 53,
+        "cols": 12,
+        "first_row": [
+          "Nodes",
+          "X",
+          "Y",
+          "Delivery demands",
+          "Picku up demands",
+          "Time windows left D",
+          "Time windows right D",
+          "Time windows left P",
+          "Time windows right P",
+          "Known time",
+          "DCs",
+          "PCs"
+        ]
+      }
+    ]
+  }
+}
