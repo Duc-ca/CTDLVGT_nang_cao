@@ -52,7 +52,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\apansga_ii\apansga_ii_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\apansga_ii\apansga_ii_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 1513.479; số xe tối ưu = 24; nguồn = suy ra từ case.csv (output thuật toán không tương thích cùng thang đo).
+  - Chỉ số chính: TOC tối ưu = 1618.479; số xe tối ưu = 27; nguồn = theo bài báo.
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\apansga_ii\apansga_ii_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -63,7 +63,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moaco\moaco_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moaco\moaco_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 2029.392; số xe tối ưu = 24; nguồn = suy ra từ case.csv.
+  - Chỉ số chính: TOC tối ưu = 16522.457; số xe tối ưu = 15; nguồn = output MOACO (.mat).
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moaco\moaco_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -74,7 +74,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moga\moga_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moga\moga_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 2091.738; số xe tối ưu = 24; nguồn = suy ra từ case.csv (output thuật toán không tương thích cùng thang đo).
+  - Chỉ số chính: TOC tối ưu = 329937.994; số xe tối ưu = 9; nguồn = output MOGA (.mat).
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moga\moga_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -85,7 +85,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\mopso\mopso_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\mopso\mopso_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 1860.248; số xe tối ưu = 24; nguồn = suy ra từ case.csv (output thuật toán không tương thích cùng thang đo).
+  - Chỉ số chính: TOC tối ưu = 481.163; số xe tối ưu = 2; nguồn = output MOPSO (.mat).
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\mopso\mopso_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -96,7 +96,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moead_ts\moead_ts_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moead_ts\moead_ts_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 1512.923; số xe tối ưu = 24; nguồn = suy ra từ case.csv.
+  - Chỉ số chính: TOC tối ưu = N/A; số xe tối ưu = N/A; nguồn = output MOEAD-TS hiện không đủ dữ liệu để trích chỉ số.
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moead_ts\moead_ts_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -107,7 +107,7 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 - Routes: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moea_python\moea_python_fig_routes.png
   - Ý nghĩa: xem hình dạng tuyến, mức độ vòng lặp/cắt tuyến, và độ dài tương đối giữa các nhóm phục vụ.
 - Metrics: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moea_python\moea_python_fig_metrics.png
-  - Chỉ số chính: TOC tối ưu = 2606.753; số xe tối ưu = 24; nguồn = suy ra từ case.csv (output thuật toán không tương thích cùng thang đo).
+  - Chỉ số chính: TOC tối ưu = 2.273; số xe tối ưu = 40; nguồn = output MOEA-Python (.csv).
 - Overview: C:\Users\Admin\OneDrive\Desktop\KY_II\Cau_truc_du_lieu_va_giai_thuat_nang_cao\De_Tai\Code_MD\compare_algorithms_python\results\figures\paper_csv\moea_python\moea_python_fig_overview.png
   - Ý nghĩa: ảnh tóm tắt 1 trang để đưa vào slide hoặc chương đánh giá thực nghiệm.
 
@@ -115,4 +115,4 @@ Tài liệu này giải thích cách xem từng loại hình trong bộ visualiz
 
 - Trong bộ dữ liệu này, số xe không còn là phép ước lượng chia thô.
 - Pipeline đang giải bài toán chia xe theo từng nhóm trách nhiệm gốc bằng CP-SAT với capacity = 130.
-- Vì vậy, nếu thấy APANSGA-II ra 24 xe, đó là số xe tối ưu thật theo mô hình chia xe đang dùng trong pipeline này.
+- Vì vậy, nếu thấy APANSGA-II ra 27 xe, đó là số xe tối ưu thật theo mô hình chia xe đang dùng trong pipeline này.

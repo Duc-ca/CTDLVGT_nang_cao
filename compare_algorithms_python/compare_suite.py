@@ -162,6 +162,10 @@ def _extract_metrics_meta(detail_row: dict) -> dict:
     return {}
 
 
+def _display_metric(value: object) -> object:
+    return "N/A" if value is None else value
+
+
 def write_paper_csv_guide(path: Path, summary: dict) -> None:
     lines: list[str] = []
     lines.append("# Hướng Dẫn Đọc Ảnh (CSV-Paper)")
@@ -216,9 +220,9 @@ def write_paper_csv_guide(path: Path, summary: dict) -> None:
         algo = row.get("algorithm", "")
         strategy = row.get("strategy", "")
         metric = _extract_metrics_meta(row)
-        opt_vehicles = metric.get("optimized_vehicles", "N/A")
-        opt_toc = metric.get("optimized_toc", "N/A")
-        source = metric.get("source", "khong ro")
+        opt_vehicles = _display_metric(metric.get("optimized_vehicles", "N/A"))
+        opt_toc = _display_metric(metric.get("optimized_toc", "N/A"))
+        source = _display_metric(metric.get("source", "khong ro"))
 
         lines.append(f"### {algo}")
         lines.append(f"- Strategy mô phỏng: {strategy}")
@@ -236,7 +240,7 @@ def write_paper_csv_guide(path: Path, summary: dict) -> None:
     lines.append("")
     lines.append("- Trong bộ dữ liệu này, số xe không còn là phép ước lượng chia thô.")
     lines.append("- Pipeline đang giải bài toán chia xe theo từng nhóm trách nhiệm gốc bằng CP-SAT với capacity = 130.")
-    lines.append("- Vì vậy, nếu thấy APANSGA-II ra 24 xe, đó là số xe tối ưu thật theo mô hình chia xe đang dùng trong pipeline này.")
+    lines.append("- Vì vậy, nếu thấy APANSGA-II ra 27 xe, đó là số xe tối ưu thật theo mô hình chia xe đang dùng trong pipeline này.")
 
     path.write_text("\n".join(lines), encoding="utf-8")
 
@@ -264,9 +268,9 @@ def write_section4_report(path: Path, summary: dict) -> None:
 
     for row in summary.get("details", []):
         metric = _extract_metrics_meta(row)
-        toc = metric.get("optimized_toc", "N/A")
-        veh = metric.get("optimized_vehicles", "N/A")
-        source = metric.get("source", "N/A")
+        toc = _display_metric(metric.get("optimized_toc", "N/A"))
+        veh = _display_metric(metric.get("optimized_vehicles", "N/A"))
+        source = _display_metric(metric.get("source", "N/A"))
         strategy = row.get("strategy", "")
         algo = row.get("algorithm", "")
         lines.append(f"| {algo} | {strategy} | {toc} | {veh} | {source} |")

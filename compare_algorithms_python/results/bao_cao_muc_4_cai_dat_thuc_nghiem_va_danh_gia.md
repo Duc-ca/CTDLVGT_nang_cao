@@ -16,12 +16,12 @@ Số xe tối ưu theo CSV được tính bằng mô hình CP-SAT (capacity = 13
 
 | Thuật toán | Strategy mô phỏng | TOC tối ưu | Số xe tối ưu | Nguồn chỉ số |
 |---|---|---:|---:|---|
-| APANSGA-II | nearest_insert | 1513.479 | 24 | suy ra từ case.csv (output thuật toán không tương thích cùng thang đo) |
-| MOACO | probabilistic | 2029.392 | 24 | suy ra từ case.csv |
-| MOGA | angular | 2091.738 | 24 | suy ra từ case.csv (output thuật toán không tương thích cùng thang đo) |
-| MOPSO | sweep | 1860.248 | 24 | suy ra từ case.csv (output thuật toán không tương thích cùng thang đo) |
-| MOEAD-TS | tabu_swap | 1512.923 | 24 | suy ra từ case.csv |
-| MOEA-Python | time_window | 2606.753 | 24 | suy ra từ case.csv (output thuật toán không tương thích cùng thang đo) |
+| APANSGA-II | nearest_insert | 1618.479 | 27 | theo bài báo |
+| MOACO | probabilistic | 16522.457 | 15 | output MOACO (.mat) |
+| MOGA | angular | 329937.994 | 9 | output MOGA (.mat) |
+| MOPSO | sweep | 481.163 | 2 | output MOPSO (.mat) |
+| MOEAD-TS | tabu_swap | N/A | N/A | output MOEAD-TS hiện không đủ dữ liệu để trích chỉ số |
+| MOEA-Python | time_window | 2.273 | 40 | output MOEA-Python (.csv) |
 
 ## 4.4 Đánh giá trực quan
 

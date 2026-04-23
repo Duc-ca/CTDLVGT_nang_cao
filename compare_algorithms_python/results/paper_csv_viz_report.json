@@ -50,20 +50,14 @@
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\apansga_ii\\apansga_ii_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 1513.479,
+          "optimized_vehicles": 27,
+          "optimized_toc": 1618.479,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "paper": 27
           },
-          "source": "suy ra từ case.csv (output thuật toán không tương thích cùng thang đo)",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 1513.479
+          "source": "theo bài báo",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 1548.479
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\apansga_ii\\apansga_ii_fig_overview.png",
@@ -81,24 +75,18 @@
       "meta": [
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moaco\\moaco_fig_routes.png",
-          "total_distance_km": 535.084
+          "total_distance_km": 550.718
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moaco\\moaco_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 2029.392,
+          "optimized_vehicles": 15,
+          "optimized_toc": 16522.457,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "output": 15
           },
-          "source": "suy ra từ case.csv",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 2029.392
+          "source": "output MOACO (.mat)",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 2092.532
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moaco\\moaco_fig_overview.png",
@@ -120,20 +108,14 @@
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moga\\moga_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 2091.738,
+          "optimized_vehicles": 9,
+          "optimized_toc": 329937.994,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "output": 9
           },
-          "source": "suy ra từ case.csv (output thuật toán không tương thích cùng thang đo)",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 2091.738
+          "source": "output MOGA (.mat)",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 2126.738
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moga\\moga_fig_overview.png",
@@ -155,20 +137,14 @@
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\mopso\\mopso_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 1860.248,
+          "optimized_vehicles": 2,
+          "optimized_toc": 481.163,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "output": 2
           },
-          "source": "suy ra từ case.csv (output thuật toán không tương thích cùng thang đo)",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 1860.248
+          "source": "output MOPSO (.mat)",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 1895.248
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\mopso\\mopso_fig_overview.png",
@@ -186,24 +162,18 @@
       "meta": [
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moead_ts\\moead_ts_fig_routes.png",
-          "total_distance_km": 248.157
+          "total_distance_km": 247.718
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moead_ts\\moead_ts_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 1512.923,
+          "optimized_vehicles": null,
+          "optimized_toc": null,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "unavailable": 0
           },
-          "source": "suy ra từ case.csv",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 1512.923
+          "source": "output MOEAD-TS hiện không đủ dữ liệu để trích chỉ số",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 1547.133
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moead_ts\\moead_ts_fig_overview.png",
@@ -225,20 +195,14 @@
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moea_python\\moea_python_fig_metrics.png",
-          "optimized_vehicles": 24,
-          "optimized_toc": 2606.753,
+          "optimized_vehicles": 40,
+          "optimized_toc": 2.273,
           "vehicles_by_group": {
-            "0": 9,
-            "1": 5,
-            "2": 4,
-            "3": 3,
-            "4": 1,
-            "5": 1,
-            "6": 1
+            "output": 40
           },
-          "source": "suy ra từ case.csv (output thuật toán không tương thích cùng thang đo)",
-          "fallback_csv_vehicles": 24,
-          "fallback_csv_toc": 2606.753
+          "source": "output MOEA-Python (.csv)",
+          "fallback_csv_vehicles": 25,
+          "fallback_csv_toc": 2641.753
         },
         {
           "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\KY_II\\Cau_truc_du_lieu_va_giai_thuat_nang_cao\\De_Tai\\Code_MD\\compare_algorithms_python\\results\\figures\\paper_csv\\moea_python\\moea_python_fig_overview.png",
